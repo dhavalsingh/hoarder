@@ -1,6 +1,6 @@
 # Hoarder
 
-[Skills](#skills) | [Model Training](#model-training) | [Models](#models) > [Local Models](#local-models) | [Mental Models](#mental-models)
+[Skills](#skills) | [Model Training](#model-training) | [Models](#models) > [Local Models](#local-models) | [GPU Programming](#gpu-programming) | [Mental Models](#mental-models)
 
 ## Skills
 
@@ -24,6 +24,11 @@
   `local` `tts` `apple-silicon` `mlx`
 - [Kirinki-110M + Kirinki-Edit-14M](https://huggingface.co/FeanorLabs/Kirinki-110M) - Feanor Labs' 74.2 MB compressed Core ML bundle transcribes English offline and cleans up fillers and spoken corrections. [Architecture](https://x.com/FeanorLabs/status/2134424958403314160) | [Browser demo](https://huggingface.co/spaces/FeanorLabs/Kirinki-110M-Demo) | [Max's post](https://x.com/max_grev/status/2134425791547228239)  
   `local` `speech-to-text` `dictation` `coreml` `onnx` `apple-silicon`
+
+## GPU Programming
+
+- [An Even Easier Introduction to CUDA (Updated)](https://developer.nvidia.com/blog/even-easier-introduction-cuda/) - NVIDIA's Mark Harris turns a C++ vector addition loop into a parallel GPU kernel, then uses profiling to show why prefetching Unified Memory matters.  
+  `cuda` `c++` `parallel-computing` `unified-memory` `profiling`
 
 ## Mental Models
 
