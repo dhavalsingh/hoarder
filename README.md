@@ -11,6 +11,8 @@
 
 - [Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/) - Google Research's experimental agent checks datasets and chooses between prompt optimization and supervised fine-tuning. [Paper](https://arxiv.org/abs/2612.25603) | [Announcement](https://x.com/GoogleResearch/status/2133971515557458158)  
   `agents` `prompt-optimization` `fine-tuning`
+- [pretrain-index](https://github.com/Sudhendra/pretrain-index) - Sudhendra's Markdown index of foundation model pretraining techniques across 27 categories, including text, vision, audio and video. [Browse online](https://pretrain-index.pages.dev/) | [Announcement](https://x.com/wthagi/status/2134453677985280379)  
+  `pretraining` `foundation-models` `multimodal` `reference`
 
 ## Models
 
