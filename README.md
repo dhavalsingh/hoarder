@@ -1,6 +1,6 @@
 # Hoarder
 
-[Skills](#skills) | [Model Training](#model-training) | [Interesting Models](#interesting-models)
+[Skills](#skills) | [Model Training](#model-training) | [Interesting Models](#interesting-models) | [Mental Models](#mental-models)
 
 ## Skills
 
@@ -13,3 +13,8 @@
 ## Interesting Models
 
 - [Muse Glimmer 1.5 30B Uncensored](https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF) - Atomic Chat's experimental GGUF edition for local inference. [Announcement](https://x.com/atomic_chat_hq/status/2134064194043736527)
+- [Caramel-2](https://github.com/naklecha/caramel-2) - 1.1B English text-to-speech model that runs offline on Apple Silicon. [Weights](https://huggingface.co/naklecha/caramel-2) | [Audio demos](https://cloudy.so/caramel) | [Announcement](https://x.com/naklecha/status/2133038098212684116)
+
+## Mental Models
+
+- [First Principles Thinking](https://x.com/BookNoteApp/status/2132830542512943392) - BookNote's guide to solving problems by separating facts from assumptions.
