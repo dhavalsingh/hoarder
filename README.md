@@ -1,6 +1,6 @@
 # Hoarder
 
-[Skills](#skills) | [Model Training](#model-training) | [LLM Inference](#llm-inference) | [Models](#models) > [Local Models](#local-models) | [GPU Programming](#gpu-programming) | [Mental Models](#mental-models)
+[Skills](#skills) | [Model Training](#model-training) | [LLM Inference](#llm-inference) | [Models](#models) > [Local Models](#local-models) | [Local AI Resources](#local-ai-resources) | [GPU Programming](#gpu-programming) | [Mental Models](#mental-models)
 
 ## Skills
 
@@ -31,6 +31,11 @@
   `local` `speech-to-text` `dictation` `coreml` `onnx` `apple-silicon`
 - [Inky](https://github.com/deepfates/inky) - Local MLX writing app for [Inkling-2-Mini-Base](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base). Compare alternate continuations and see how repeated passes through the model's layers change its predictions. [Model release](https://thinkingmachines.ai/news/inkling-2-mini-base/) | [Original post](https://x.com/deepfates/status/2131596417621967294)  
   `local` `mlx` `apple-silicon` `base-model` `creative-writing` `interpretability`
+
+## Local AI Resources
+
+- [The Local AI Lab at Stanford](https://local-ai.stanford.edu/) - A student lab building open models and agents that run on your own hardware. Its 16-module course goes from a first model call to a contract-review agent. [Hands-on course](https://shivamkalakaar.github.io/local-ai-lab-agents/) | [Anvita Gupta's post](https://x.com/avgupta_me/status/2134156704510288346)  
+  `local` `open-models` `agents` `post-training` `course`
 
 ## GPU Programming
 
