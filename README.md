@@ -22,6 +22,8 @@
   `local` `abliterated` `uncensored` `gguf`
 - [Caramel-2](https://github.com/naklecha/caramel-2) - 1.1B English text-to-speech model that runs offline on Apple Silicon. [Weights](https://huggingface.co/naklecha/caramel-2) | [Audio demos](https://cloudy.so/caramel) | [Announcement](https://x.com/naklecha/status/2133038098212684116)  
   `local` `tts` `apple-silicon` `mlx`
+- [Kirinki-110M + Kirinki-Edit-14M](https://huggingface.co/FeanorLabs/Kirinki-110M) - Feanor Labs' 74.2 MB compressed Core ML bundle transcribes English offline and cleans up fillers and spoken corrections. [Architecture](https://x.com/FeanorLabs/status/2134424958403314160) | [Browser demo](https://huggingface.co/spaces/FeanorLabs/Kirinki-110M-Demo) | [Max's post](https://x.com/max_grev/status/2134425791547228239)  
+  `local` `speech-to-text` `dictation` `coreml` `onnx` `apple-silicon`
 
 ## Mental Models
 
