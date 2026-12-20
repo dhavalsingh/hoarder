@@ -24,6 +24,8 @@
   `local` `tts` `apple-silicon` `mlx`
 - [Kirinki-110M + Kirinki-Edit-14M](https://huggingface.co/FeanorLabs/Kirinki-110M) - Feanor Labs' 74.2 MB compressed Core ML bundle transcribes English offline and cleans up fillers and spoken corrections. [Architecture](https://x.com/FeanorLabs/status/2134424958403314160) | [Browser demo](https://huggingface.co/spaces/FeanorLabs/Kirinki-110M-Demo) | [Max's post](https://x.com/max_grev/status/2134425791547228239)  
   `local` `speech-to-text` `dictation` `coreml` `onnx` `apple-silicon`
+- [Inky](https://github.com/deepfates/inky) - Local MLX writing app for [Inkling-2-Mini-Base](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base). Compare alternate continuations and see how repeated passes through the model's layers change its predictions. [Model release](https://thinkingmachines.ai/news/inkling-2-mini-base/) | [Original post](https://x.com/deepfates/status/2131596417621967294)  
+  `local` `mlx` `apple-silicon` `base-model` `creative-writing` `interpretability`
 
 ## GPU Programming
 
