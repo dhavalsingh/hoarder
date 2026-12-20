@@ -1,6 +1,6 @@
 # Hoarder
 
-[Skills](#skills) | [Model Training](#model-training) | [Models](#models) > [Local Models](#local-models) | [GPU Programming](#gpu-programming) | [Mental Models](#mental-models)
+[Skills](#skills) | [Model Training](#model-training) | [LLM Inference](#llm-inference) | [Models](#models) > [Local Models](#local-models) | [GPU Programming](#gpu-programming) | [Mental Models](#mental-models)
 
 ## Skills
 
@@ -13,6 +13,11 @@
   `agents` `prompt-optimization` `fine-tuning`
 - [pretrain-index](https://github.com/Sudhendra/pretrain-index) - Sudhendra's Markdown index of foundation model pretraining techniques across 27 categories, including text, vision, audio and video. [Browse online](https://pretrain-index.pages.dev/) | [Announcement](https://x.com/wthagi/status/2134453677985280379)  
   `pretraining` `foundation-models` `multimodal` `reference`
+
+## LLM Inference
+
+- [Inference Techniques](https://inference-optimization.lxe.co/) - Search benchmarks and sources for GPU kernels, quantization, KV caching, speculative decoding, scheduling, serving and performance measurement. [GitHub](https://github.com/lxe/inference-optimization) | [Original post](https://x.com/shubh6200/status/2134680016621576278)  
+  `llm-inference` `benchmarks` `quantization` `kv-cache` `speculative-decoding` `serving`
 
 ## Models
 
